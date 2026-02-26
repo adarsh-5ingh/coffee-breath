@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Breath Cafe - Digital Menu</title>
+    <meta name="description" content="Coffee Breath Cafe Digital Menu - Coffee & Eatery in Kharadi, Pune">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2d5a27">
+</head>
+<body>
+    <!-- Floating Coffee Elements for Ambiance -->
+    <div class="floating-elements">
+        <div class="floating-coffee">☕</div>
+        <div class="floating-coffee">🫘</div>
+        <div class="floating-coffee">☕</div>
+        <div class="floating-coffee">🍰</div>
+        <div class="floating-coffee">☕</div>
+        <div class="floating-coffee">🫘</div>
+        <div class="floating-coffee">☕</div>
+        <div class="floating-coffee">🥐</div>
+    </div>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-container">
+                <div class="logo">
+                    <div class="coffee-icon">☕</div>
+                    <div class="logo-text">
+                        <h1>COFFEE BREATH</h1>
+                        <p>COFFEE & EATERY</p>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">4.8 (44 reviews)</span>
+                </div>
+            </div>
+
+            <div class="restaurant-info">
+                <p class="location">📍 Global Highstreet, Kharadi, Pune</p>
+                <p class="price-range">💰 ₹200-400 per person</p>
+                <p class="contact">📞 095613 97233</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="search-filter">
+        <div class="search-filter-wrapper">
+            <input type="text" id="searchInput" placeholder="Search menu items..." class="search-box">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="beverages">Beverages</button>
+                <button class="filter-btn" data-category="food">Food</button>
+                <button class="filter-btn" data-category="veg">Veg</button>
+                <button class="filter-btn" data-category="non-veg">Non-Veg</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="menu-container">
+        <!-- BEVERAGES SECTION -->
+        <section class="menu-section" data-category="beverages">
+            <h2 class="section-title">☕ Beverages</h2>
+
+            <!-- FRAPPES -->
+            <div class="subsection">
+                <h3 class="subsection-title">Frappes</h3>
+                <div class="menu-items">
+                    <div class="menu-item" data-tags="coffee frappe cold beverage">
+                        <div class="item-info">
+                            <h4>Classic Cold Coffee</h4>
+                            <p class="description">300ml • 250 kcal</p>
+                        </div>
+                        <span class="price">₹199</span>
+                    </div>
+                    <div class="menu-item" data-tags="hazelnut frappe coffee beverage">
+                        <div class="item-info">
+                            <h4>Hazelnut Frappe</h4>
+                            <p class="description">300ml • 332 kcal</p>
+                        </div>
+                        <span class="price">₹229</span>
+                    </div>
+                    <div class="menu-item" data-tags="caramel frappe coffee beverage">
+                        <div class="item-info">
+                            <h4>Caramel Frappe</h4>
+                            <p class="description">300ml • 420 kcal</p>
+                        </div>
+                        <span class="price">₹229</span>
+                    </div>
+                    <div class="menu-item" data-tags="mocha frappe coffee chocolate beverage">
+                        <div class="item-info">
+                            <h4>Mocha Frappe</h4>
+                            <p class="description">300ml • 420 kcal</p>
+                        </div>
+                        <span class="price">₹229</span>
+                    </div>
+                    <div class="menu-item" data-tags="tiramisu frappe coffee beverage">
+                        <div class="item-info">
+                            <h4>Tiramisu Frappe</h4>
+                            <p class="description">300ml • 300 kcal</p>
+                        </div>
+                        <span class="price">₹229</span>
+                    </div>
+                    <div class="menu-item" data-tags="vanilla frappe coffee beverage">
+                        <div class="item-info">
+                            <h4>Vanilla Frappe</h4>
+                            <p class="description">300ml • 300 kcal</p>
+                        </div>
+                        <span class="price">₹229</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SHAKES -->
+            <div class="subsection">
+                <h3 class="subsection-title">Shakes</h3>
+                <div class="menu-items">
+                    <div class="menu-item" data-tags="vanilla shake beverage">
+                        <div class="item-info">
+                            <h4>Vanilla Shake</h4>
+                            <p class="description">330ml</p>
+                        </div>
+                        <span class="price">₹229</span>
+                    </div>
+                    <div class="menu-item" data-tags="peanut butter hazelnut shake beverage">
+                        <div class="item-info">
+                            <h4>Peanut Butter & Hazelnut Shake</h4>
+                            <p class="description">330ml</p>
+                        </div>
+                        <span class="price">₹289</span>
+                    </div>
+                    <div class="menu-item" data-tags="nutella oreo shake chocolate beverage">
+                        <div class="item-info">
+                            <h4>Nutella Oreo Shake</h4>
+                            <p class="description">330ml</p>
+                        </div>
+                        <span class="price">₹309</span>
+                    </div>
+                    <div class="menu-item" data-tags="coffee brownie shake beverage">
+                        <div class="item-info">
+                            <h4>Coffee Brownie Shake</h4>
+                            <p class="description">330ml</p>
+                        </div>
+                        <span class="price">₹289</span>
+                    </div>
+                    <div class="menu-item" data-tags="kitkat chocolate shake beverage">
+                        <div class="item-info">
+                            <h4>Kit-Kat Chocolate Shake</h4>
+                            <p class="description">330ml</p>
+                        </div>
+                        <span class="price">₹279</span>
+                    </div>
+                    <div class="menu-item" data-tags="strawberry shake beverage">
+                        <div class="item-info">
+                            <h4>Strawberry Shake</h4>
+                            <p class="description">330ml</p>
+                        </div>
+                        <span class="price">₹229</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MOJITOS -->
+            <div class="subsection">
+                <h3 class="subsection-title">Mojitos</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="lemon mojito beverage veg">
+                        <div class="item-info">
+                            <h4>Lemon Mojito <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Fresh & zesty</p>
+                        </div>
+                        <span class="price">₹159</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="watermelon mojito beverage veg">
+                        <div class="item-info">
+                            <h4>Watermelon Mojito <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Refreshing summer drink</p>
+                        </div>
+                        <span class="price">₹189</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="blue lagoon mojito beverage veg">
+                        <div class="item-info">
+                            <h4>Blue Lagoon Mojito <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Tropical paradise</p>
+                        </div>
+                        <span class="price">₹199</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="strawberry mojito beverage veg">
+                        <div class="item-info">
+                            <h4>Strawberry Mojito <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Berry fresh delight</p>
+                        </div>
+                        <span class="price">₹189</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="blueberry mojito beverage veg">
+                        <div class="item-info">
+                            <h4>Blueberry Mojito <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Antioxidant rich</p>
+                        </div>
+                        <span class="price">₹179</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ICED TEA -->
+            <div class="subsection">
+                <h3 class="subsection-title">Iced Tea</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="lemon iced tea beverage veg">
+                        <div class="item-info">
+                            <h4>Lemon Iced Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Classic refresher</p>
+                        </div>
+                        <span class="price">₹129</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="peach iced tea beverage veg">
+                        <div class="item-info">
+                            <h4>Peach Iced Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Sweet & fruity</p>
+                        </div>
+                        <span class="price">₹149</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="strawberry iced tea beverage veg">
+                        <div class="item-info">
+                            <h4>Strawberry Iced Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Berry infusion</p>
+                        </div>
+                        <span class="price">₹139</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="blueberry iced tea beverage veg">
+                        <div class="item-info">
+                            <h4>Blueberry Iced Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Antioxidant boost</p>
+                        </div>
+                        <span class="price">₹149</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HOT TEAS -->
+            <div class="subsection">
+                <h3 class="subsection-title">Tea's</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="ginger tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Ginger Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Warming & spicy</p>
+                        </div>
+                        <span class="price">₹89</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="lemon grass tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Lemon Grass Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Aromatic & soothing</p>
+                        </div>
+                        <span class="price">₹89</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="green tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Green Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Healthy antioxidants</p>
+                        </div>
+                        <span class="price">₹69</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="lemon honey tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Lemon Honey Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Natural immunity boost</p>
+                        </div>
+                        <span class="price">₹89</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="assam tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Assam Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Strong & malty</p>
+                        </div>
+                        <span class="price">₹79</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="egyptian mint tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Egyptian Mint Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Refreshing mint</p>
+                        </div>
+                        <span class="price">₹89</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="apple cranberry tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Apple Cranberry Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Fruity & tart</p>
+                        </div>
+                        <span class="price">₹99</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="fennel green tea hot beverage veg">
+                        <div class="item-info">
+                            <h4>Fennel Green Tea <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Digestive & aromatic</p>
+                        </div>
+                        <span class="price">₹89</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOD SECTION -->
+        <section class="menu-section" data-category="food">
+            <h2 class="section-title">🍽️ Food</h2>
+
+            <!-- PASTA -->
+            <div class="subsection">
+                <h3 class="subsection-title">Pasta</h3>
+
+                <h4 class="pasta-type">Alfredo (Pasta tossed in cream sauce)</h4>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="alfredo pasta veg food">
+                        <div class="item-info">
+                            <h4>Veg Alfredo <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Creamy white sauce with vegetables</p>
+                        </div>
+                        <span class="price">₹329</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="alfredo pasta chicken non-veg food">
+                        <div class="item-info">
+                            <h4>Chicken Alfredo <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Creamy pasta with grilled chicken</p>
+                        </div>
+                        <span class="price">₹389</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="alfredo pasta prawn non-veg food">
+                        <div class="item-info">
+                            <h4>Prawn Alfredo <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Rich cream sauce with prawns</p>
+                        </div>
+                        <span class="price">₹419</span>
+                    </div>
+                </div>
+
+                <h4 class="pasta-type">Arrabiata (Spicy tomato basil sauce)</h4>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="arrabiata pasta veg food spicy">
+                        <div class="item-info">
+                            <h4>Veg Arrabiata <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Spicy tomato sauce with vegetables</p>
+                        </div>
+                        <span class="price">₹329</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="arrabiata pasta chicken non-veg food spicy">
+                        <div class="item-info">
+                            <h4>Chicken Arrabiata <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Spicy tomato pasta with chicken</p>
+                        </div>
+                        <span class="price">₹389</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="arrabiata pasta prawn non-veg food spicy">
+                        <div class="item-info">
+                            <h4>Prawn Arrabiata <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Fiery tomato sauce with prawns</p>
+                        </div>
+                        <span class="price">₹419</span>
+                    </div>
+                </div>
+
+                <h4 class="pasta-type">Spaghetti Aglio E Olio (Olive oil, garlic & paprika)</h4>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="aglio olio pasta veg food">
+                        <div class="item-info">
+                            <h4>Veg Aglio E Olio <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Classic olive oil & garlic pasta</p>
+                        </div>
+                        <span class="price">₹319</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="aglio olio pasta chicken non-veg food">
+                        <div class="item-info">
+                            <h4>Chicken Aglio E Olio <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Olive oil pasta with grilled chicken</p>
+                        </div>
+                        <span class="price">₹379</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="aglio olio pasta prawn non-veg food">
+                        <div class="item-info">
+                            <h4>Prawn Aglio E Olio <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Garlic oil pasta with prawns</p>
+                        </div>
+                        <span class="price">₹419</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- THAI CURRIES -->
+            <div class="subsection">
+                <h3 class="subsection-title">Thai Curries</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="green thai curry veg food 650gm">
+                        <div class="item-info">
+                            <h4>Green Thai Curry <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Baby corn, carrot, mushrooms, broccoli (650gm • 1501 kcal)</p>
+                        </div>
+                        <span class="price">₹419</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="red thai curry veg food 650gm">
+                        <div class="item-info">
+                            <h4>Red Thai Curry <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Baby corn, carrot, mushrooms, broccoli (650gm • 1372 kcal)</p>
+                        </div>
+                        <span class="price">₹419</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="chicken green thai curry non-veg food">
+                        <div class="item-info">
+                            <h4>Chicken Green Thai Curry <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Sliced chicken braised in green curry (650gm • 1730 kcal)</p>
+                        </div>
+                        <span class="price">₹489</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="chicken red thai curry non-veg food">
+                        <div class="item-info">
+                            <h4>Chicken Red Thai Curry <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Sliced chicken braised in red curry (650gm • 1741 kcal)</p>
+                        </div>
+                        <span class="price">₹489</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="prawns green thai curry non-veg food">
+                        <div class="item-info">
+                            <h4>Prawns in Green Thai Curry <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Prawns braised in green curry (650gm • 1593 kcal)</p>
+                        </div>
+                        <span class="price">₹509</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="prawns red thai curry non-veg food">
+                        <div class="item-info">
+                            <h4>Prawns in Red Thai Curry <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Prawns braised in red curry (650gm • 1625 kcal)</p>
+                        </div>
+                        <span class="price">₹509</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BURGERS -->
+            <div class="subsection">
+                <h3 class="subsection-title">Burgers</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="veg crispy burger veg food">
+                        <div class="item-info">
+                            <h4>Veg Crispy Burger <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Crispy veggie patty with fresh vegetables</p>
+                        </div>
+                        <span class="price">₹159</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="cottage cheese burger veg food">
+                        <div class="item-info">
+                            <h4>Cottage Cheese Burger <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Grilled cottage cheese patty</p>
+                        </div>
+                        <span class="price">₹249</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="peri peri paneer burger veg food spicy">
+                        <div class="item-info">
+                            <h4>Peri Peri Paneer Burger <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Spicy peri peri seasoned paneer</p>
+                        </div>
+                        <span class="price">₹239</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="peri peri chicken burger non-veg food spicy">
+                        <div class="item-info">
+                            <h4>Peri Peri Chicken Burger <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Grilled chicken with peri peri spices</p>
+                        </div>
+                        <span class="price">₹249</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="three chicken burger non-veg food">
+                        <div class="item-info">
+                            <h4>Three Chicken Burger <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Triple chicken patty burger</p>
+                        </div>
+                        <span class="price">₹269</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SANDWICHES -->
+            <div class="subsection">
+                <h3 class="subsection-title">Sandwiches</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="veg club sandwich veg food">
+                        <div class="item-info">
+                            <h4>Veg Club Sandwich <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Crisp lettuce, tomatoes, cucumber, cheese, grilled vegetables & pesto sauce (4 pcs • 472 kcal)</p>
+                        </div>
+                        <span class="price">₹299</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="non-veg club sandwich non-veg food">
+                        <div class="item-info">
+                            <h4>Non-Veg Club Sandwich <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Chicken, fried egg, lettuce, tomatoes & pesto sauce (4 pcs • 490 kcal)</p>
+                        </div>
+                        <span class="price">₹329</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="classic roasted chicken sandwich non-veg food">
+                        <div class="item-info">
+                            <h4>Classic Roasted Chicken Sandwich <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Classic roasted chicken with tomato perfecta (4 pcs • 591 kcal)</p>
+                        </div>
+                        <span class="price">₹389</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="grilled cottage cheese sandwich veg food">
+                        <div class="item-info">
+                            <h4>Grilled Cottage Cheese Sandwich <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Grilled paneer with vegetables</p>
+                        </div>
+                        <span class="price">₹379</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SOUPS -->
+            <div class="subsection">
+                <h3 class="subsection-title">Soups</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="tomato basil soup veg food">
+                        <div class="item-info">
+                            <h4>Tomato Basil Soup <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Tomato soup with fresh basil, served with garlic bread</p>
+                        </div>
+                        <span class="price">₹189</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="minestrone soup veg food">
+                        <div class="item-info">
+                            <h4>Minestrone Soup <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Traditional Italian tomato flavoured vegetable soup</p>
+                        </div>
+                        <span class="price">₹199</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="cream of chicken soup non-veg food">
+                        <div class="item-info">
+                            <h4>Cream of Chicken Soup <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Garlic & thyme scented chicken soup with garlic bread</p>
+                        </div>
+                        <span class="price">₹219</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="classic manchow soup veg food">
+                        <div class="item-info">
+                            <h4>Classic Manchow Soup <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Indo-Chinese style soup</p>
+                        </div>
+                        <span class="price">₹189</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="classic chicken manchow soup non-veg food">
+                        <div class="item-info">
+                            <h4>Classic Chicken Manchow Soup <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Chicken manchow soup with vegetables</p>
+                        </div>
+                        <span class="price">₹219</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- APPETIZERS -->
+            <div class="subsection">
+                <h3 class="subsection-title">Appetizers</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="french fries veg food appetizer">
+                        <div class="item-info">
+                            <h4>French Fries <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Crispy golden fries</p>
+                        </div>
+                        <span class="price">₹189</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="peri peri fries veg food appetizer spicy">
+                        <div class="item-info">
+                            <h4>Peri Peri Fries <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Spicy seasoned fries</p>
+                        </div>
+                        <span class="price">₹199</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="hash brown potatoes veg food appetizer">
+                        <div class="item-info">
+                            <h4>Hash Brown Potatoes <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Crispy potato hash browns</p>
+                        </div>
+                        <span class="price">₹199</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="ichilli cheese toast veg food appetizer">
+                        <div class="item-info">
+                            <h4>Ichilli Cheese Toast <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Spicy cheese toast</p>
+                        </div>
+                        <span class="price">₹209</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="grilled chicken sausages non-veg food appetizer">
+                        <div class="item-info">
+                            <h4>Grilled Chicken Sausages <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Juicy grilled chicken sausages</p>
+                        </div>
+                        <span class="price">₹289</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="butter garlic mushrooms veg food appetizer">
+                        <div class="item-info">
+                            <h4>Butter Garlic Mushrooms <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Sautéed mushrooms in butter garlic</p>
+                        </div>
+                        <span class="price">₹249</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="butter garlic prawns non-veg food appetizer">
+                        <div class="item-info">
+                            <h4>Butter Garlic Prawns <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Fresh prawns bathed in delicious garlic butter sauce</p>
+                        </div>
+                        <span class="price">₹349</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="french toast veg food appetizer">
+                        <div class="item-info">
+                            <h4>French Toast <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Served with maple syrup, fruit compote and whipped cream</p>
+                        </div>
+                        <span class="price">₹199</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="loaded nachos veg food appetizer">
+                        <div class="item-info">
+                            <h4>Loaded Nachos <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Crispy nachos with cheese and toppings</p>
+                        </div>
+                        <span class="price">₹149</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="chicken loaded nachos non-veg food appetizer">
+                        <div class="item-info">
+                            <h4>Chicken Loaded Nachos <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">Nachos topped with chicken and cheese</p>
+                        </div>
+                        <span class="price">₹189</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SALADS -->
+            <div class="subsection">
+                <h3 class="subsection-title">Salads</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="caesar salad veg food salad">
+                        <div class="item-info">
+                            <h4>Caesar Salad <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Romaine lettuce, garlic croutons, caesar dressing, grated parmesan (424 kcal)</p>
+                        </div>
+                        <span class="price">₹279</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="melon salad veg food salad">
+                        <div class="item-info">
+                            <h4>Melon Salad <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Watermelon, musk melon, mixed lettuce, walnut and feta cheese (297 kcal)</p>
+                        </div>
+                        <span class="price">₹309</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="protein salad veg food salad">
+                        <div class="item-info">
+                            <h4>Protein Salad <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Protein packed salad with lettuce, barley, broccoli, bell pepper, pomegranate, cucumber, avocado, cherry tomatoes, paneer, almonds and walnut with basil pesto dressing (619 kcal)</p>
+                        </div>
+                        <span class="price">₹359</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="chickpeas salad veg food salad">
+                        <div class="item-info">
+                            <h4>Chickpeas Salad <span class="veg-badge">🟢</span></h4>
+                            <p class="description">Chickpeas, cucumber, tomatoes, red onion, fresh herbs like parsley or dill and a flavorful dressing often lemon juice and olive based</p>
+                        </div>
+                        <span class="price">₹409</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SALAD ADD-ONS -->
+            <div class="subsection">
+                <h3 class="subsection-title">Salad Add-ons</h3>
+                <div class="menu-items">
+                    <div class="menu-item veg" data-tags="cheese addon veg">
+                        <div class="item-info">
+                            <h4>Cheese <span class="veg-badge">🟢</span></h4>
+                            <p class="description">80gm • 240 kcal</p>
+                        </div>
+                        <span class="price">₹69</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="prawn addon non-veg">
+                        <div class="item-info">
+                            <h4>Prawn <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">89gm • 120 kcal</p>
+                        </div>
+                        <span class="price">₹129</span>
+                    </div>
+                    <div class="menu-item non-veg" data-tags="chicken addon non-veg">
+                        <div class="item-info">
+                            <h4>Chicken <span class="non-veg-badge">🔴</span></h4>
+                            <p class="description">80gm • 137 kcal</p>
+                        </div>
+                        <span class="price">₹99</span>
+                    </div>
+                    <div class="menu-item veg" data-tags="vegetables addon veg">
+                        <div class="item-info">
+                            <h4>Vegetables <span class="veg-badge">🟢</span></h4>
+                            <p class="description">100gm • 30 kcal</p>
+                        </div>
+                        <span class="price">₹89</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cafe Image Slider Section -->
+    <section class="image-slider-section">
+        <div class="slider-container">
+            <h2 class="slider-title">📸 Our Cafe Gallery</h2>
+            <div class="slider-wrapper">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slide active">
+                        <img src="https://dineout-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/1/20/7f492cf5-543a-4d57-8686-17424c4cafc4_image0d35c78f51b4841e5827d1b9184130be3.JPG" alt="Coffee Breath Cafe Interior" />
+                        <div class="slide-caption">Welcome to Coffee Breath Cafe</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://b.zmtcdn.com/data/pictures/3/22363663/53a706b568c06003ab7c26294f7cb02e.jpeg?fit=around|750:500&crop=750:500;*,*" alt="Coffee Breath Cafe Ambiance" />
+                        <div class="slide-caption">Cozy atmosphere & great food</div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-dots" id="sliderDots">
+                <button class="dot active" onclick="currentSlide(1)"></button>
+                <button class="dot" onclick="currentSlide(2)"></button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>Coffee Breath Cafe</h3>
+                <p>📍 Shop No.3, Global Highstreet, Global Precioso Rd, EON Free Zone, Kharadi, Pune 411014</p>
+                <p>📞 095613 97233</p>
+                <p>⏰ Open till 1:00 AM</p>
+                <p>💰 ₹200-400 per person</p>
+            </div>
+            <div class="services">
+                <h4>Services</h4>
+                <p>🍽️ Dine-in • 🚗 Kerbside pickup • 🛵 No-contact delivery</p>
+            </div>
+            <div class="social-rating">
+                <p>⭐ 4.8/5 (44 reviews)</p>
+                <a href="https://maps.app.goo.gl/Z6DW1EuMEvzAp3QcA" target="_blank" class="map-link">
+                    📍 View on Google Maps
+                </a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2024 Coffee Breath Cafe. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
