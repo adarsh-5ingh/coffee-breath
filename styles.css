@@ -58,7 +58,8 @@ body::before {
     position: sticky;
     top: 0;
     z-index: 100;
-    transition: all 0.3s ease;
+    transition: padding 0.5s cubic-bezier(0.4, 0.0, 0.2, 1);
+    will-change: padding;
 }
 
 /* Compact header when scrolling */
@@ -76,8 +77,10 @@ body::before {
     overflow: hidden;
     margin-bottom: 0;
     padding: 0;
-    transition: all 0.3s ease;
+    transition: opacity 0.5s ease-out, max-height 0.5s ease-out, padding 0.5s ease-out, margin 0.5s ease-out;
+    will-change: opacity, max-height;
 }
+
 
 .header-content {
     max-width: 800px;
@@ -139,6 +142,8 @@ body::before {
     border-radius: 8px;
     backdrop-filter: blur(5px);
     border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: opacity 0.5s ease-out, max-height 0.5s ease-out, padding 0.5s ease-out, margin 0.5s ease-out;
+    will-change: opacity, max-height;
 }
 
 .restaurant-info p {
@@ -159,13 +164,14 @@ body::before {
     z-index: 90;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     border: 1px solid var(--border-gray);
-    transition: all 0.3s ease;
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+    will-change: opacity, transform;
 }
 
 /* Hide search and filter when scrolling */
 .search-filter.header-scrolled {
     opacity: 0;
-    transform: translateY(-20px);
+    transform: translateY(-10px);
     pointer-events: none;
 }
 
@@ -680,9 +686,9 @@ body::before {
 
     .search-filter {
         top: 280px;
-        margin: 1rem;
+        margin: 1rem 0.5rem;
         padding: 0.75rem;
-        width: calc(100% - 2rem);
+        width: calc(100% - 1rem);
         position: sticky;
     }
 
@@ -726,15 +732,15 @@ body::before {
 
     .section-title::before,
     .section-title::after {
-        width: 50px;
+        width: 30px;
     }
 
     .section-title::before {
-        left: calc(50% - 140px);
+        left: calc(50% - 100px);
     }
 
     .section-title::after {
-        right: calc(50% - 140px);
+        right: calc(50% - 100px);
     }
 
     .subsection {
@@ -826,6 +832,37 @@ body::before {
         font-size: 0.85rem;
         margin: 0.2rem 0;
     }
+
+    /* Extra small screens - hide decorative lines completely */
+    .section-title::before,
+    .section-title::after {
+        display: none;
+    }
+
+    /* Fix search filter overflow on very small screens */
+    .search-filter {
+        margin: 0.5rem 0.25rem;
+        width: calc(100% - 0.5rem);
+        padding: 0.5rem;
+    }
+
+    .search-box {
+        padding: 8px 12px;
+        padding-left: 35px;
+        font-size: 0.85rem;
+    }
+
+    .search-filter::before {
+        left: 18px;
+        top: 18px;
+        font-size: 0.9rem;
+    }
+
+    .filter-btn {
+        font-size: 0.75rem;
+        padding: 5px 10px;
+        min-width: 50px;
+    }
 }
 
 /* Coffee Ambiance Decorations */
@@ -843,7 +880,7 @@ body::before {
 .floating-coffee {
     position: absolute;
     font-size: 2rem;
-    opacity: 0.7;
+    opacity: 0.4;
     animation: float 15s infinite linear;
     color: var(--primary-green);
 }

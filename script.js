@@ -14,28 +14,45 @@ document.addEventListener('DOMContentLoaded', function() {
 function initializeScrollHeader() {
     const header = document.querySelector('.header');
     const searchFilter = document.querySelector('.search-filter');
-    let lastScrollY = window.scrollY;
     let isScrolled = false;
+    let scrollTimeout;
+    let lastScrollY = 0;
 
     function handleScroll() {
         const currentScrollY = window.scrollY;
 
-        // Add/remove scrolled class based on scroll position
-        if (currentScrollY > 50 && !isScrolled) {
-            header.classList.add('scrolled');
-            searchFilter.classList.add('header-scrolled');
-            isScrolled = true;
-        } else if (currentScrollY <= 50 && isScrolled) {
-            header.classList.remove('scrolled');
-            searchFilter.classList.remove('header-scrolled');
-            isScrolled = false;
+        // Clear any pending timeout
+        if (scrollTimeout) {
+            clearTimeout(scrollTimeout);
         }
+
+        // Add delay to prevent rapid changes
+        scrollTimeout = setTimeout(() => {
+            // Much wider hysteresis gap to prevent flickering
+            if (currentScrollY > 100 && !isScrolled) {
+                header.classList.add('scrolled');
+                searchFilter.classList.add('header-scrolled');
+                isScrolled = true;
+            } else if (currentScrollY <= 20 && isScrolled) {
+                header.classList.remove('scrolled');
+                searchFilter.classList.remove('header-scrolled');
+                isScrolled = false;
+            }
+        }, 50); // Small delay to prevent rapid firing
 
         lastScrollY = currentScrollY;
     }
 
-    // Use throttled scroll handler for better performance
-    window.addEventListener('scroll', debounce(handleScroll, 16));
+    // Use throttled scroll handler
+    let throttleTimeout;
+    window.addEventListener('scroll', () => {
+        if (!throttleTimeout) {
+            throttleTimeout = setTimeout(() => {
+                handleScroll();
+                throttleTimeout = null;
+            }, 16);
+        }
+    }, { passive: true });
 }
 
 // Search functionality
