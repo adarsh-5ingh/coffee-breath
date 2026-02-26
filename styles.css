@@ -658,11 +658,13 @@ body::before {
         padding: 1rem;
     }
 
+    /* Keep initial mobile header similar to desktop */
     .logo-container {
         flex-direction: column;
         gap: 0.75rem;
         text-align: center;
         align-items: center;
+        margin-bottom: 1rem;
     }
 
     .logo {
@@ -676,12 +678,76 @@ body::before {
         margin-bottom: 0.25rem;
     }
 
+    .logo-text p {
+        font-size: 0.9rem;
+        margin-top: 0;
+    }
+
     .coffee-icon {
         font-size: 2.5rem;
     }
 
     .rating {
         text-align: center;
+    }
+
+    .stars {
+        font-size: 1.2rem;
+        margin-bottom: 0.25rem;
+        display: block;
+    }
+
+    .rating-text {
+        font-size: 0.9rem;
+        opacity: 0.9;
+    }
+
+    /* Compact single-line scrolled state for mobile */
+    .header.scrolled {
+        padding: 0.75rem 1rem;
+    }
+
+    .header.scrolled .logo-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0;
+        gap: 1rem;
+    }
+
+    .header.scrolled .logo {
+        flex-direction: row;
+        gap: 0.75rem;
+        align-items: center;
+    }
+
+    .header.scrolled .logo-text h1 {
+        font-size: 1.3rem;
+        margin-bottom: 0;
+        line-height: 1.2;
+    }
+
+    .header.scrolled .logo-text p {
+        font-size: 0.8rem;
+        margin-top: 0.1rem;
+    }
+
+    .header.scrolled .coffee-icon {
+        font-size: 2rem;
+    }
+
+    .header.scrolled .rating {
+        text-align: right;
+        flex-shrink: 0;
+    }
+
+    .header.scrolled .stars {
+        font-size: 1.1rem;
+        margin-bottom: 0.1rem;
+    }
+
+    .header.scrolled .rating-text {
+        font-size: 0.85rem;
     }
 
     .search-filter {
@@ -823,14 +889,15 @@ body::before {
     }
 
     .restaurant-info {
-        padding: 0.75rem;
+        padding: 0.4rem 0.6rem;
         text-align: center;
-        margin-top: 0.5rem;
+        margin-top: 0;
+        border-radius: 6px;
     }
 
     .restaurant-info p {
-        font-size: 0.85rem;
-        margin: 0.2rem 0;
+        font-size: 0.7rem;
+        margin: 0.1rem 0;
     }
 
     /* Extra small screens - hide decorative lines completely */
